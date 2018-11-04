@@ -1,3 +1,3 @@
 Welcome to the tanksandcrates wiki!
 
-![]([[https://github.com/wizard02/tanksandcrates/blob/master/img/tanks.png|alt=tanks])
+![]([[https://github.com/Wizard02/tanksandcrates/blob/master/tanks.png|alt=tanks])
